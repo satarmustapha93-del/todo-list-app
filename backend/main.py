@@ -7,6 +7,8 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
+import utils.transport
+import utils.session
 DB = Path("/tmp/todo.db")
 
 def connect():
